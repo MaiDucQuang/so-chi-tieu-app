@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Sổ Chi Tiêu",
+    "slug": "so-chi-tieu",
+    "version": "1.0.0",
+    "scheme": "sochitieu",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Cho phép tự động định vị địa điểm chi tiêu của bạn."
+        }
+      ]
+    ]
+  }
+}

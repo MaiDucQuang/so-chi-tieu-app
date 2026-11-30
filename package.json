@@ -1,0 +1,20 @@
+{
+  "name": "so-chi-tieu-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website + Mobile App Sổ Chi Tiêu & Thu Nhập (Offline-first, Đa ví, Tự định vị GPS, Thống kê Tuần/Tháng)",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "npm run test --workspace=@so-chi-tieu/shared",
+    "dev:web": "npm run dev --workspace=@so-chi-tieu/web",
+    "build:web": "npm run build --workspace=@so-chi-tieu/web",
+    "start:mobile": "npm run start --workspace=@so-chi-tieu/mobile",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
